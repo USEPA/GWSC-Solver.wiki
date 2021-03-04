@@ -1,1 +1,1 @@
-Welcome to the GWSC-Solver wiki!
+# Welcome to the GWSC-Solver wiki
