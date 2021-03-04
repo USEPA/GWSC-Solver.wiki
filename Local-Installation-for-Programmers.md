@@ -13,7 +13,7 @@
 * [Additional Information on Installation](https://github.com/microsoft/vscode-jupyter)
 
 ### PyPi packages
-#### NOTE: scipy and numpy require the specific versions listed below. All other packages may be updated to the latest release.
+#### NOTE: scipy and numpy require the specific versions listed below. All other packages may be updated to their latest releases.
 * ipykernel>=5.5.0   # The IPython kernel for Jupyter.
 * numpy==1.19.3   # NumPy is the fundamental package for array computing with Python.
 * scipy==1.2.1   # SciPy: Scientific Library for Python
