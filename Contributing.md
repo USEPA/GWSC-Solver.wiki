@@ -10,7 +10,7 @@ Provides management support and oversight to the [Land Remediation & Technology 
 
 ### US EPA Web Tool Administration & Contract Support Team
 
-*Ms. Ruth Corn, US EPA COR; 
+* Ms. Ruth Corn, US EPA COR; 
 * Dr. Daniel Young, US EPA WACOR & PQAM.
 
 ### Contractor Software Development Support
