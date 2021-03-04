@@ -14,8 +14,8 @@ Ms. Ruth Corn, US EPA COR; Dr. Daniel Young, US EPA WACOR & PQAM.
 
 ### Contractor Software Development Support
 
-Dr. Raghuraman Venkatapathy, Pegasus, provides lead server and co-programming support for this tool.
-Mr. Jacob Specht, Global Quality Corporation, provides co-lead programming and co-server support for this tool.
+* Dr. Raghuraman Venkatapathy, Pegasus, provides lead server and co-programming support for this tool.
+* Mr. Jacob Specht, Global Quality Corporation, provides co-lead programming and co-server support for this tool.
 
 #### Contractor Administrative Support
 
