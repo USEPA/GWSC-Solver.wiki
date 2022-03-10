@@ -16,7 +16,7 @@ Provides management support and oversight to the [Land Remediation & Technology 
 ### Contractor Software Development Support
 
 * Dr. Raghuraman Venkatapathy, Pegasus, provides lead server and co-programming support for this tool.
-* Mr. Jacob Specht, Global Quality Corporation, provides co-lead programming and co-server support for this tool.
+* Mr. Jacob Specht, Global Quality Corporation, provides co-lead programming and co-server support for this tool. specht.jacob@epa.gov and jacob@gqc.com.
 
 #### Contractor Administrative Support
 
